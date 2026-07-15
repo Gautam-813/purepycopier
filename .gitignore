@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+build/
+*.log
+server_*backup*.zip
+
+config.json
+data/
+dist/config.json
+dist/data/
+
+.env
